@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider</title>
+    <style>
+        img {
+            width: 180px;
+            height: 150px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .slides {
+            display: flex;
+            height: 250px;
+            width: 50vw;
+            margin-left: 40px;
+            background-color: gold;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px 0 rgb(0, 0, 0.2, 0), 0 4px 18px 0 rgb(0, 0, 0.6, 0.19);
+        }
+
+        .slide {
+            margin: 10px 10px;
+            border-radius: 10px;
+            background-color: white;
+            color: black;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        .divider {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .slidesHoriz {
+            display: flex;
+            flex-direction: column;
+            height: 80vh;
+
+            margin-left: 20px;
+            background-color: white;
+            overflow-y: auto;
+            scroll-behavior: smooth;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px 0 rgb(0, 0, 0.2, 0), 0 4px 18px 0 rgb(0, 0, 0.6, 0.19);
+        }
+
+        .slideH {
+            margin: 10px 10px;
+            border-radius: 10px;
+            background-color: gold;
+
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <h1>Slider Example</h1>
+        <div class="divider">
+            <div class="slides">
+                <div class="slide">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+                <div class="slide">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+                <div class="slide">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+                <div class="slide">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+                <div class="slide">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+                <div class="slide">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+            </div>
+            <div class="slidesHoriz">
+                <div class="slideH">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+                <div class="slideH">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+                <div class="slideH">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+                <div class="slideH">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+                <div class="slideH">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+                <div class="slideH">
+                    <img src="product.jpeg">
+                    <p>This is Product </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
